@@ -1,0 +1,401 @@
+{
+    "asset": {
+        "version": "1.0",
+        "extras": {
+            "ion": {
+                "georeferenced": true
+            },
+            "cesium": {
+                "credits": [
+                    {
+                        "html": "<html>Gaia3D</html>",
+                        "showOnScreen": true
+                    }
+                ]
+            }
+        }
+    },
+    "geometricError": 363.3591085729316,
+    "root": {
+        "boundingVolume": {
+            "region": [
+                -1.69818428,
+                0.64018224,
+                -1.69816886,
+                0.64019414,
+                992.26914069,
+                1050.08157703
+            ]
+        },
+        "refine": "ADD",
+        "children": [
+            {
+                "boundingVolume": {
+                    "region": [
+                        -1.69818428,
+                        0.64018224,
+                        -1.69816886,
+                        0.64019414,
+                        992.26914069,
+                        1050.08157703
+                    ]
+                },
+                "refine": "ADD",
+                "geometricError": 2.0,
+                "children": [
+                    {
+                        "boundingVolume": {
+                            "region": [
+                                -1.69818418,
+                                0.64018224,
+                                -1.69817657,
+                                0.64018819,
+                                993.87920564,
+                                1050.02629118
+                            ]
+                        },
+                        "refine": "ADD",
+                        "geometricError": 1.0,
+                        "children": [
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818401,
+                                        0.64018224,
+                                        -1.69818037,
+                                        0.64018521,
+                                        994.51203564,
+                                        1050.02629118
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0AA.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.6981804,
+                                        0.64018223,
+                                        -1.69817659,
+                                        0.64018519,
+                                        993.89384539,
+                                        998.21384751
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0AB.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818037,
+                                        0.64018521,
+                                        -1.69817657,
+                                        0.64018819,
+                                        994.3336135,
+                                        998.79986672
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0AC.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818415,
+                                        0.64018524,
+                                        -1.69818035,
+                                        0.64018821,
+                                        996.77018038,
+                                        1025.27993041
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0AD.pnts"
+                                }
+                            }
+                        ],
+                        "content": {
+                            "uri": "data/R0A.pnts"
+                        }
+                    },
+                    {
+                        "boundingVolume": {
+                            "region": [
+                                -1.69817662,
+                                0.64018222,
+                                -1.69816892,
+                                0.64018814,
+                                992.9771207,
+                                1045.05833472
+                            ]
+                        },
+                        "refine": "ADD",
+                        "geometricError": 1.0,
+                        "children": [
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817662,
+                                        0.64018222,
+                                        -1.69817277,
+                                        0.64018518,
+                                        992.9771207,
+                                        1031.19939351
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0BA.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.6981728,
+                                        0.64018222,
+                                        -1.69816895,
+                                        0.64018516,
+                                        993.25155782,
+                                        1018.18265532
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0BB.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817277,
+                                        0.64018518,
+                                        -1.69816897,
+                                        0.64018814,
+                                        993.92729701,
+                                        1027.98215579
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0BC.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817659,
+                                        0.6401852,
+                                        -1.69817275,
+                                        0.64018816,
+                                        993.21295621,
+                                        1045.05833472
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0BD.pnts"
+                                }
+                            }
+                        ],
+                        "content": {
+                            "uri": "data/R0B.pnts"
+                        }
+                    },
+                    {
+                        "boundingVolume": {
+                            "region": [
+                                -1.69817657,
+                                0.64018819,
+                                -1.69816892,
+                                0.64019413,
+                                994.5411,
+                                1029.98992067
+                            ]
+                        },
+                        "refine": "ADD",
+                        "geometricError": 1.0,
+                        "children": [
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817657,
+                                        0.64018819,
+                                        -1.69817274,
+                                        0.64019116,
+                                        994.5411,
+                                        1027.9991268
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0CA.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817277,
+                                        0.64018816,
+                                        -1.69816896,
+                                        0.64019114,
+                                        995.29137508,
+                                        1029.03959942
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0CB.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817274,
+                                        0.64019116,
+                                        -1.69816896,
+                                        0.64019413,
+                                        996.07172308,
+                                        1029.98992067
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0CC.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69817654,
+                                        0.64019118,
+                                        -1.69817272,
+                                        0.64019414,
+                                        995.72246902,
+                                        1012.67764661
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0CD.pnts"
+                                }
+                            }
+                        ],
+                        "content": {
+                            "uri": "data/R0C.pnts"
+                        }
+                    },
+                    {
+                        "boundingVolume": {
+                            "region": [
+                                -1.69818422,
+                                0.64018823,
+                                -1.69817651,
+                                0.64019413,
+                                994.76509403,
+                                1035.73356414
+                            ]
+                        },
+                        "refine": "ADD",
+                        "geometricError": 1.0,
+                        "children": [
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818416,
+                                        0.64018823,
+                                        -1.69818037,
+                                        0.64019118,
+                                        995.63949006,
+                                        1035.19270073
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0DA.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818039,
+                                        0.64018821,
+                                        -1.69817654,
+                                        0.64019116,
+                                        994.76509403,
+                                        1012.615133
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0DB.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.69818037,
+                                        0.64019118,
+                                        -1.69817651,
+                                        0.64019413,
+                                        995.1965836,
+                                        1017.31201165
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0DC.pnts"
+                                }
+                            },
+                            {
+                                "boundingVolume": {
+                                    "region": [
+                                        -1.6981842,
+                                        0.6401912,
+                                        -1.69818034,
+                                        0.64019412,
+                                        997.73615372,
+                                        1012.12489833
+                                    ]
+                                },
+                                "refine": "ADD",
+                                "geometricError": 1.0,
+                                "content": {
+                                    "uri": "data/R0DD.pnts"
+                                }
+                            }
+                        ],
+                        "content": {
+                            "uri": "data/R0D.pnts"
+                        }
+                    }
+                ],
+                "content": {
+                    "uri": "data/R0.pnts"
+                }
+            }
+        ]
+    }
+}

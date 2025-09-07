@@ -1,0 +1,42 @@
+{
+    "asset": {
+        "version": "1.0",
+        "generator": "Optimized Single Tile DAE Converter",
+        "geoLocation": {
+            "latitude": 54.658447,
+            "longitude": -130.500557,
+            "altitude": -60.0
+        },
+        "layerid": 21375,
+        "folderid": 1354,
+        "projectid": 456
+    },
+    "geometricError": 100.0,
+    "root": {
+        "boundingVolume": {
+            "box": [
+                -2401451.9429330677,
+                -2811683.616052592,
+                5179433.463064248,
+                50.0,
+                0.0,
+                0.0,
+                0.0,
+                50.0,
+                0.0,
+                0.0,
+                0.0,
+                50.0
+            ]
+        },
+        "geometricError": 50.0,
+        "content": {
+            "uri": "model.gltf"
+        },
+        "extras": {
+            "reference_id": "7364c1e3-be0c-4afb-8446-db8db60bd823",
+            "triangle_count": 441968,
+            "single_optimized_tile": true
+        }
+    }
+}

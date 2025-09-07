@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+
+  <Placemark>
+    <name>Tanker 1</name>
+    <Model>
+      <altitudeMode>relativeToGround</altitudeMode>
+      <Location>
+        <longitude>-130.500557</longitude>
+        <latitude>54.658447</latitude>
+        <altitude>-60</altitude>
+      </Location>
+      <Orientation>
+        <heading>45</heading>
+        <tilt>0</tilt>
+        <roll>0</roll>
+      </Orientation>
+      <Scale>
+        <x>10</x>
+        <y>10</y>
+        <z>10</z>
+      </Scale>
+      <Link>
+        <href>model.dae</href>
+      </Link>
+    </Model>
+  </Placemark>
+
+  <Placemark>
+    <name>Tanker 2</name>
+    <Model>
+      <altitudeMode>relativeToGround</altitudeMode>
+      <Location>
+        <longitude>-130.102057</longitude>
+        <latitude>54.951739</latitude>
+        <altitude>-60</altitude>
+      </Location>
+      <Orientation>
+        <heading>40</heading>
+        <tilt>0</tilt>
+        <roll>0</roll>
+      </Orientation>
+      <Scale>
+        <x>10</x>
+        <y>10</y>
+        <z>10</z>
+      </Scale>
+      <Link>
+        <href>model.dae</href>
+      </Link>
+    </Model>
+  </Placemark>
+
+
+  <Placemark>
+    <name>Tanker 2</name>
+    <Model>
+      <altitudeMode>relativeToGround</altitudeMode>
+      <Location>
+        <longitude>-129.696359</longitude>
+        <latitude>55.390985</latitude>
+        <altitude>-60</altitude>
+      </Location>
+      <Orientation>
+        <heading>35</heading>
+        <tilt>0</tilt>
+        <roll>0</roll>
+      </Orientation>
+      <Scale>
+        <x>10</x>
+        <y>10</y>
+        <z>10</z>
+      </Scale>
+      <Link>
+        <href>model.dae</href>
+      </Link>
+    </Model>
+  </Placemark>
+
+</Document>
+</kml>
+ 
